@@ -1,0 +1,11 @@
+Sistema operativo: Nos muestra los usos de hardware como el uso de la cpu y la ram
+permite el uso de aplicaciones en los servicios y ajusta la gestion de usuarios y permisos
+
+Node.js: Pemite la ejecucion en el servidor y muestra los manejos generados 
+
+Aplicación server.js: principalmente nos muestra el inicio del servidor 
+y las respuestas de solicitudes a los codigos
+
+Puerto: el numero identifica de donde se esta generando el servicio que se solicita
+
+Logs: detecta los errores que puedan aparecer en el sistema

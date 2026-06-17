@@ -1,0 +1,9 @@
+cuando se ejecuta el node server se muestra una pestaña con la informacion solicitada
+al hacer uso de /estado se genera esta funcionando
+
+
+app.get('/estado', (req, res) => {
+  res.json({
+    estado: "Servidor funcionando",
+    servicio: "API comunitaria"
+  }); 
